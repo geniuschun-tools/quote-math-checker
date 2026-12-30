@@ -1,7 +1,7 @@
 {
   "name": "quote-math-checker",
-  "displayName": "Quote Math Checker",
-  "version": "1.0.0",
+  "displayName": "Quote and Invoice Math Checker",
+  "version": "1.0.1",
   "description": "A read-only agent that recalculates a quote, estimate or invoice line by line and lists wrong totals, dates and quantities before you send it.",
   "author": { "name": "geniuschun" },
   "homepage": "https://geniuschun.gumroad.com/l/quote-and-proposal-system",

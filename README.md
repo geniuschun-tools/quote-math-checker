@@ -1,4 +1,4 @@
-# Quote Math Checker
+# Quote and Invoice Math Checker
 
 One wrong line total, and the tax, total and deposit under it are wrong too.
 
