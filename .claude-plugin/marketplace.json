@@ -1,0 +1,12 @@
+{
+  "name": "geniuschun-quote-tools",
+  "description": "Small, plain-text Claude Code tools for quotes and invoices by geniuschun.",
+  "owner": { "name": "geniuschun" },
+  "plugins": [
+    {
+      "name": "quote-math-checker",
+      "source": "./",
+      "description": "A read-only agent that recalculates a quote or invoice and lists what is wrong."
+    }
+  ]
+}
